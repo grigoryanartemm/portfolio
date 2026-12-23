@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eff0ed">
+  <title>Artem Grigoryan | Film, Image, Space</title>
+  <meta name="description" content="Artem Grigoryan. Director and creative director working across film, image and space. Selected campaigns, visual worlds and exhibitions.">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="../assets/img/intro/intro-002.jpg">
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#home" aria-label="Artem Grigoryan, home">ARTEM GRIGORYAN<span class="status-dot" aria-hidden="true"></span></a>
+    <nav aria-label="Main navigation">
+      <a href="#work">Work</a><a href="#worlds">Worlds</a><a href="#about">About</a><a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="main-view">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <img class="hero-image" src="../assets/img/artdir/artdir-001.jpg" width="2600" height="1733" alt="IMKMODE campaign, art direction by Artem Grigoryan" fetchpriority="high">
+      <div class="hero-title"><p class="mono">DIRECTOR &amp; CREATIVE DIRECTOR</p><h1 id="hero-title">ARTEM<br>GRIGORYAN</h1></div>
+      <a class="hero-credit mono" href="#project/imkmode"><span>IMKMODE</span><span>ART DIRECTION</span><i data-icon="ArrowUpRight"></i></a>
+    </section>
+    <div class="index-line mono"><span>FILM / IMAGE / SPACE</span><span>SELECTED &amp; INDEPENDENT WORK</span><a href="#work" aria-label="Selected work" title="Selected work"><i data-icon="ArrowDown"></i></a></div>
+
+    <section class="work-section" id="work" aria-labelledby="work-title">
+      <header class="section-heading"><h2 id="work-title">Selected work<span class="sup" id="work-count">09</span></h2><div class="filters mono" role="group" aria-label="Filter projects"><button type="button" class="active" data-filter="all" aria-pressed="true">All</button><button type="button" data-filter="film" aria-pressed="false">Film</button><button type="button" data-filter="image" aria-pressed="false">Image</button><button type="button" data-filter="space" aria-pressed="false">Space</button></div></header>
+      <div class="project-grid" id="project-grid"></div>
+      <p class="empty-state" id="empty-state" hidden>No projects in this selection.</p>
+    </section>
+
+    <section class="worlds-section" id="worlds" aria-labelledby="worlds-title">
+      <header class="section-heading"><div><p class="eyebrow mono">INDEPENDENT IMAGE STUDIES</p><h2 id="worlds-title">Visual Worlds<span class="sup">06</span></h2></div><span class="section-note mono">FORM. BODY. MATTER.</span></header>
+      <div class="world-grid" id="world-grid"></div>
+    </section>
+
+    <section class="about-section" id="about" aria-labelledby="about-title">
+      <div class="about-top mono"><span>ARTEM GRIGORYAN</span><span>DIRECTOR / CREATIVE DIRECTOR</span></div>
+      <div class="about-layout"><h2 id="about-title">Image.<br>Space.<br>Motion.</h2><div class="about-copy"><p>I work across film, image and space. My practice brings together creative direction, art direction and visual development for brands, artists and independent projects.</p><p>Material, light, bodies and atmosphere. Each frame is part of a larger world.</p><p class="mono about-studio">CO-PRODUCER<br><a href="#project/lumiere-noire">LUMIÈRE NOIRE STUDIO <i data-icon="ArrowUpRight"></i></a></p><img class="about-portrait" src="../assets/img/intro/intro-002.jpg" width="1440" height="1800" loading="lazy" alt="Artem Grigoryan"></div></div>
+    </section>
+
+    <footer class="contact-section" id="contact"><p class="mono eyebrow">CONTACT</p><a class="contact-title" href="https://t.me/syrosap" target="_blank" rel="noopener">Let's make<br>something matter.<i data-icon="ArrowUpRight"></i></a><div class="contact-links mono"><a href="https://t.me/syrosap" target="_blank" rel="noopener">TELEGRAM <i data-icon="ArrowUpRight"></i></a><a href="https://www.instagram.com/syrosap/" target="_blank" rel="noopener">INSTAGRAM <i data-icon="ArrowUpRight"></i></a><a href="https://www.instagram.com/lumierenoirrre/" target="_blank" rel="noopener">LUMIÈRE NOIRE <i data-icon="ArrowUpRight"></i></a></div><div class="colophon mono"><span>© ARTEM GRIGORYAN</span><span>FILM / IMAGE / SPACE</span><a href="../">ORIGINAL PORTFOLIO <i data-icon="ArrowUpRight"></i></a></div></footer>
+  </main>
+
+  <main id="project-view" class="project-view" hidden></main>
+
+  <dialog id="film-dialog" class="film-dialog" aria-label="Film player"><button class="icon-button dialog-close" type="button" data-close-film title="Close film" aria-label="Close film"><i data-icon="X"></i></button><video id="film-player" controls playsinline preload="none"></video></dialog>
+  <dialog id="image-dialog" class="image-dialog" aria-label="Image viewer"><div class="viewer-toolbar mono"><span id="image-label"></span><span id="image-count"></span><button class="icon-button" type="button" data-close-image title="Close image" aria-label="Close image"><i data-icon="X"></i></button></div><button class="icon-button image-prev" type="button" data-image-step="-1" title="Previous image" aria-label="Previous image"><i data-icon="ArrowLeft"></i></button><img id="viewer-image" alt=""><button class="icon-button image-next" type="button" data-image-step="1" title="Next image" aria-label="Next image"><i data-icon="ArrowRight"></i></button></dialog>
+  <script src="../assets/gallery-data.js?v=20261003-imkmode-18"></script>
+  <script src="icons.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
